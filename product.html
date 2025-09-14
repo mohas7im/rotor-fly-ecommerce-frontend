@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="/assets/images/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="assets/fonts/clash-display.css" />
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-lg bg-body-tertiary fixed-top navbar-bor pb-0"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="#"
+          ><img
+            src="/assets/images/drone-logo.png"
+            class="nav-logo me-2"
+            alt=""
+          />Rotor Chopper</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse"
+          id="navbarNavDropdown"
+          style="flex-grow: 0.5; justify-content: space-between"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="">Home</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Shop
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Order</a></li>
+                <li><a class="dropdown-item" href="#">Payment</a></li>
+                <li>
+                  <a class="dropdown-item" href="#">Track your Shipment</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Explore</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">About</a>
+            </li>
+          </ul>
+          <div class="divide">
+            <a href=""><i class="bi bi-search"></i></a>
+            <a href=""><i class="bi bi-heart"></i></a>
+            <a href=""><i class="bi bi-bag"></i></a>
+            <a href=""><i class="bi bi-person"></i></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <section class="product-main">
+      <div class="d-padding container">
+        <div class="row">
+          <div class="col-6">
+            <div class="product-buy" id="product_buy">
+              <img src="/assets/images/drone-buy-1.png" alt="" />
+            </div>
+
+            <div class="product-buy-select" id="product_select">
+              <img src="/assets/images/drone-buy-1.png" alt="" />
+              <img src="/assets/images/image.png" alt="" />
+              <img src="/assets/images/productsimages.png" alt="" />
+              <img src="/assets/images/product-page/djiremote.jpg" alt="" />
+              <img src="/assets/images/product-page/dji.jpeg" alt="" />
+              <img src="/assets/images/product-page/drone-1.png" alt="" />
+              <img src="/assets/images/product-page/drone-2.png" alt="" />
+              <img src="/assets/images/product-page/drone-3.png" alt="" />
+            </div>
+          </div>
+          <div class="col-6 product-card-right">
+            <div class="product-card-right-content">
+              <h6>In Stock <span class="grey-text">- Ships in 24 hrs</span></h6>
+              <h2 class="sub-heading fw-bold">Phantom X Pro</h2>
+              <p class="">
+                8k Cinematic 40-min Flight Time AI Obstacle avoidance
+              </p>
+              <h4><span class="grey-text">$2400</span> &nbsp;$1200</h4>
+              <p class="grey-text">
+                Experience unmatched aerial performance with the phantom X pro-
+                designed for filmmakers,explorers, and industrial users who
+                demand clarity, stability, and control.Fly smarter,shoot sharper
+              </p>
+
+              <h5 class="grey-text small-text">
+                <img src="/assets/images/star.png" alt="" />4.8<a href="">
+                  (80 review)</a
+                >
+              </h5>
+
+              <div class="product-buy-button">
+                <div class="button-add-dec" id="product_mod"><h4 id="dec" onclick="red()">-</h4><input type="number" value="1" ><h4 id="inc" onclick="add()">+</h4></div>
+                <button class="all-button use-case-button">Add to cart</button>
+                <button class="wishlist"id="wishlistheart">
+                  <img src="/assets/images/wishlist-black.png" alt="" />
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="product-desc">
+      <div class="d-padding container">
+        <div class="product-desc-upper">
+          <h3 class="fw-bold sub-title">Product Description</h3>
+          <p class="grey-text">
+            capture Cinematic shots with stunning clarity.Whether you're filming
+            a documentary or surveying a remote area, Phantom X Pro ensures
+            sharp results and reliable flight.
+          </p>
+        </div>
+        <table class="table table-mid">
+          <thead>
+            <tr>
+              <th scope="col">Whats in the box</th>
+              <th scope="col">Tech specs</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1*Phantom X Pro Drone</td>
+              <td>Camera:8K,UHD,1" CMOS sensor</td>
+            </tr>
+            <tr>
+              <td>1*smart controller</td>
+              <td>Flight Time:40 mins</td>
+            </tr>
+            <tr>
+              <td>2*Intelligent Batteries</td>
+              <td>Range <span>10 km (FCC)</span></td>
+            </tr>
+            <tr>
+              <td>1*Fast Charger</td>
+              <td>Weight:1.2 kg</td>
+            </tr>
+            <tr>
+              <td>1*carry case</td>
+              <td>Wind resistence:Level 6</td>
+            </tr>
+            <tr>
+              <td>4x Propellers(sets)</td>
+              <td>Battery:6000mAh Li-Po</td>
+            </tr>
+            <tr>
+              <td>User manual + Setup guide</td>
+              <td>Connectivity:wifi,Bluetooth 5.0, GPS</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section class="pilot-page d-padding">
+      <div class="pilot-page-head sub-heading text-capitalize text-center">
+        What our pilots are saying
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4">
+            <div class="card h-100">
+              <div class="card-body card-body-content">
+                <p class="grey-text">
+                  The camera clarity blew my mind. It's like flying a full movie
+                  studio - crisp, smooth, and absolutely stunning from every
+                  possible angle.
+                </p>
+                <div class="card-body-text">
+                  <h6 class="small-text fw-bold mb-0">Alex R.</h6>
+                  <span class="very-small-text grey-text">Filmmaker</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="card h-100">
+              <div class="card-body card-body-content">
+                <p class="grey-text">
+                  Used this drone for land surveys.It's accurate, accurate,
+                  quick to deploy, easy to control, and delivers high resolution
+                  data i can actually rely on.
+                </p>
+                <div class="card-body-text">
+                  <h6 class="small-text fw-bold mb-0">Diego M.</h6>
+                  <span class="very-small-text grey-tex"
+                    >Construction Manager</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="card h-100">
+              <div class="card-body card-body-content">
+                <p class="grey-text">
+                  From unboxing to first flight, everything felt premium.
+                  Controls were intuitive, camera was sharp, and battery life
+                  easily lasted longer than i expected.
+                </p>
+                <div class="card-body-text">
+                  <h6 class="small-text fw-bold mb-0">Marcus B.</h6>
+                  <span class="very-small-text grey-text">Tech Enthusiast</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="related-products">
+      <div class="container d-padding">
+        <h3>Related-Products</h3>
+
+        <div class="row">
+          <div class="col">
+            <div class="card product-card" style="width: 18rem">
+              <div class="stock-wishlist">
+                <p class="mb-0">In Stock</p>
+                <span
+                  ><img src="/assets/images/wishlist-black.png" alt=""
+                /></span>
+              </div>
+              <img
+                src="/assets/images/drone-buy-1.png"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h5 class="card-title small-text">DJI mavic ultra pro</h5>
+                <p class="card-text grey-text small-text">
+                  12k camera 5hrs-flight
+                </p>
+                <div class="card-bottom">
+                  <span class="small-text">$1200</span>
+                  <button class="card-bottom-button">Add to cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col"></div>
+          <div class="col">One of three columns</div>
+        </div>
+      </div>
+    </section>
+    <section class="footer">
+      <div class="d-padding">
+        <div class="footer-big-title text-center">
+          <img src="/assets/images/image.png" alt="" />
+          <h1 class="display-2 big-heading">Rotor Fly</h1>
+        </div>
+      </div>
+    </section>
+    <div class="footer-bottom">
+      <p class="sub-title mb-0">Shop</p>
+      <img src="/assets/images/drone-logo.png" alt="" />
+      <p class="sub-title mb-0">About Us</p>
+      <img src="/assets/images/drone-logo.png" alt="" />
+      <p class="sub-title mb-0">Support</p>
+      <img src="/assets/images/drone-logo.png" alt="" />
+      <p class="sub-title mb-0">Blog</p>
+      <img src="/assets/images/drone-logo.png" alt="" />
+      <p class="sub-title mb-0">Return & Warranty</p>
+      <img src="/assets/images/drone-logo.png" alt="" />
+      <p class="sub-title mb-0">Contact</p>
+    </div>
+
+    <script src="javaproduct.js"></script>
+  </body>
+</html>

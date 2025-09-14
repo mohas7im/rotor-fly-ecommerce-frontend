@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inner</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="/assets/images/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="assets/fonts/clash-display.css" />
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-lg bg-body-tertiary fixed-top navbar-bor pb-0"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="#"
+          ><img
+            src="/assets/images/drone-logo.png"
+            class="nav-logo me-2"
+            alt=""
+          />Rotor Chopper</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse"
+          id="navbarNavDropdown"
+          style="flex-grow: 0.5; justify-content: space-between"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="index.html#landing-page"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Shop
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Order</a></li>
+                <li><a class="dropdown-item" href="#">Payment</a></li>
+                <li>
+                  <a class="dropdown-item" href="#">Track your Shipment</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#use-case">Explore</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#blog">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">About</a>
+            </li>
+          </ul>
+          <div class="divide">
+            <a href=""><i class="bi bi-search"></i></a>
+            <a href=""><i class="bi bi-heart"></i></a>
+            <a href=""><i class="bi bi-bag"></i></a>
+            <a href=""><i class="bi bi-person"></i></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <section class="inner-landing">
+      <div class="container d-padding upper-part">
+        <div class="inner-sub-heading">
+          <div class="upper-left">
+            <h2 class="sub-heading">
+              Shop cutting-edge drones for <br />every mission
+            </h2>
+            <p>
+              Explore high performance drones built for cinematography,
+              surveying,<br />
+              recreation, and more - all backed by expert support and fast
+              shipping
+            </p>
+            <button class="all-button use-case-button">Explore Drones</button>
+          </div>
+        </div>
+        <div class="upper-right">
+          <img src="/assets/images/land-imaged.png" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <section class="products-page">
+      <div class="container d-padding">
+        <h3 class="sub-heading text-center">Find Your Perfect Drone</h3>
+        <div class="products-button text-center">
+          <button class="item-button" onclick="productsByCategory('All')">All</button>
+          <button class="item-button" onclick="productsByCategory('Best Selling')">Best Seller</button>
+          <button class="item-button"onclick="productsByCategory('New Arrival')">New Arrival </button>
+          <button class="item-button" onclick="productsByCategory('Pro Pick')">Pro Pick</button>
+          
+        </div>
+        <div class="detail-show">
+          <h4 class="small-text"><i class="bi bi-filter"></i>Filter</h4>
+          <input type="search"id="searchInput" placeholder="search">
+          <h4 class="small-text">Showing 1 of <span class="small-text" id="total-product"></span></h4>
+        </div>
+       <div id="productItem" class="row"></div>
+
+<div class="pagination-container">
+  <button id="prevBtn">Prev</button>
+  <span id="pageNumbers"></span>
+  <button id="nextBtn">Next</button>
+</div>
+
+
+      </div>
+    </section>
+    <section class="service-page">
+      <div class="d-padding container">
+        <div class="shop-main-page">
+          <div class="shop-head">
+            <h4 class="display-4 sub-heading text-center">Why Shop With Us</h4>
+          </div>
+          <div class="container">
+            <div class="row">
+              <div class="col-lg-3 p-0">
+                <div class="card">
+                  <div class="card-body">
+                    <i class="bi bi-truck fs-2"></i>
+                    <h5 class="card-title mb-4">Free Shipping</h5>
+
+                    <span class="card-text grey-text"
+                      >On domestic orders above rs.999</span
+                    >
+
+                    <p class="card-text grey-text mt-2">
+                      Enjoy fast and free delivery on qualified purchases.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-3 p-0">
+                <div class="card">
+                  <div class="card-body">
+                    <i class="bi bi-telephone-outbound fs-2"></i>
+                    <h5 class="card-title mb-4">Expert Support</h5>
+
+                    <span class="card-text grey-text"
+                      >Talk to real drone specialist</span
+                    >
+                    <p class="card-text grey-text mt-2">
+                      Whether you're buying or flying <br />- we're here to help
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-3 p-0">
+                <div class="card">
+                  <div class="card-body">
+                    <i class="bi bi-gear fs-2"></i>
+                    <h5 class="card-title mb-4">Drone Service/Repairs</h5>
+
+                    <span class="card-text grey-text"
+                      >Certified technicians at your service.</span
+                    >
+                    <p class="card-text grey-text mt-2">
+                      Keep your gear flight ready with trusted maintenance.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-3 p-0">
+                <div class="card">
+                  <div class="card-body">
+                    <i class="bi bi-file-lock2-fill fs-2"></i>
+                    <h5 class="card-title mb-4">Secure Payment</h5>
+
+                    <span class="card-text grey-text"
+                      >Full encrypted checkout system.</span
+                    >
+                    <p class="card-text grey-text mt-2">
+                      Shop with confidence using our industry-grade security.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="use-case-page" id="use-case">
+      <div class="d-padding container">
+        <h4 class="display-4 sub-heading text-center">Shop By Use Case</h4>
+        <p class="grey-text small-text text-center">
+          Find the right drone for your purpose - Whether you're shooting
+          cinematic footage,<br />
+          racing through the skies, or inspecting job sites with precision.
+        </p>
+        <div class="text-center">
+          <div class="row use-case">
+            <div class="col-6 aerial">
+              <img src="/assets/images/aerial-view.jpg" alt="" />
+            </div>
+
+            <div class="col-lg-6 m-auto">
+              <h4>Aerial Photography</h4>
+              <p>
+                Capture stunning landscapes, cinematic sequences, and high-res
+                stills with drones built for filmmakers and content creators
+              </p>
+              <button class="all-button use-case-button">View Drones</button>
+            </div>
+            <div class="col-lg-6 m-auto">
+              <h4>Mapping & Surveying</h4>
+              <p>
+                Use GPS-enabled drones with precise imaging for land surveys,
+                agriculture, and construction planning.
+              </p>
+              <button class="all-button use-case-button">View Drones</button>
+            </div>
+            <div class="col-lg-6 aerial">
+              <img src="/assets/images/drone-survey.webp" alt="" />
+            </div>
+            <div class="col-lg-6 aerial">
+              <img src="/assets/images/racing-fpv.jpg" alt="" />
+            </div>
+            <div class="col-lg-6 m-auto">
+              <h4>Racing & FPV</h4>
+              <p>
+                Experience high speed, low latency flight with agile drones
+                designed for first-person - view racing and freestyle flying.
+              </p>
+              <button class="all-button use-case-button">View Drones</button>
+            </div>
+
+            <div class="col-lg-6 m-auto">
+              <h4>Commercial Inspection</h4>
+              <p>
+                Get powerful drones built for infrastucture inspection,
+                security, and industrial monitoring with thermal and zoom
+                capabilites
+              </p>
+              <button class="all-button use-case-button">View Drones</button>
+            </div>
+            <div class="col-lg-6 aerial">
+              <img src="/assets/images/inspection-drone.jpg" alt="" />
+            </div>
+            <div class="col-lg-6 aerial">
+              <img src="/assets/images/agri-drone.jpg" alt="" />
+            </div>
+
+            <div class="col-lg-6 m-auto">
+              <h4>Agriculture & Crop Monitoring</h4>
+              <p>
+                Optimize yields and monitor crop health with drones built for
+                precision agriculture,equipped with multispectral sensors and
+                NDVI imaging.
+              </p>
+              <button class="all-button use-case-button">View Drones</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="rating">
+      <div class="container d-padding">
+        <div
+          class="pilot-page-head display-4 sub-heading text-capitalize text-center"
+        >
+          What our pilots are saying
+        </div>
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-4">
+              <div class="card h-100 auto-caro">
+                <div class="card-body card-body-content">
+                  <p class="grey-text">
+                    The camera clarity blew my mind. It's like flying a full
+                    movie studio - crisp, smooth, and absolutely stunning from
+                    every possible angle.
+                  </p>
+                  <div class="card-body-text">
+                    <h6 class="small-text fw-bold mb-0">Alex R.</h6>
+                    <span class="very-small-text grey-text">Filmmaker</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="card h-100 auto-caro">
+                <div class="card-body card-body-content">
+                  <p class="grey-text">
+                    Used this drone for land surveys.It's accurate, accurate,
+                    quick to deploy, easy to control, and delivers high
+                    resolution data i can actually rely on.
+                  </p>
+                  <div class="card-body-text">
+                    <h6 class="small-text fw-bold mb-0">Diego M.</h6>
+                    <span class="very-small-text grey-text">Construction Manager</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="card h-100 auto-caro">
+                <div class="card-body card-body-content">
+                  <p class="grey-text">
+                    From unboxing to first flight, everything felt premium.
+                    Controls were intuitive, camera was sharp, and battery life
+                    easily lasted longer than i expected.
+                  </p>
+                  <div class="card-body-text">
+                    <h6 class="small-text fw-bold mb-0">Marcus B.</h6>
+                    <span class="very-small-text grey-text"
+                      >Tech Enthusiast</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="footer-page">
+      <div class="d-padding">
+        <div class="footer-page-main container">
+          <div class="footer-page-head">
+            <span class="sub-heading text-capitalize"
+              >stay updated. fly smarter</span
+            >
+            <p class="grey-text">
+              Get the latest on new launches, tips, and exclusive offers
+            </p>
+          </div>
+          <div class="footer-image-div">
+            <img src="./assets/images/drone-footer.webp" alt="" />
+            <div class="footer-page-buttons">
+              <div class="footer-button-left">
+                <p class="sub-title fw-bold mb-0">follow more</p>
+                <div class="follow-icons">
+                  <a href=""><img src="/assets/images/x.png" alt="" /></a>
+                  <a href=""><img src="/assets/images/f.png" alt="" /></a>
+                  <a href="">
+                    <img src="/assets/images/instagram.png" alt=""
+                  /></a>
+                </div>
+              </div>
+              <div class="footer-button-right">
+                <button
+                  class="btn demo-button rounded-pill text-center"
+                  type="submit"
+                >
+                  Subsribe Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-big-title text-center">
+          <img src="/assets/images/image.png" alt="" />
+          <h1 class="display-2 big-heading">Rotor Fly</h1>
+        </div>
+      </div>
+    </section>
+    <div class="footer-bottom">
+      <p class="sub-title mb-0">Shop</p>
+      <img src="/assets/images/drone-logo.png" alt="" />
+      <p class="sub-title mb-0">About Us</p>
+      <img src="/assets/images/drone-logo.png" alt="" />
+      <p class="sub-title mb-0">Support</p>
+      <img src="/assets/images/drone-logo.png" alt="" />
+      <p class="sub-title mb-0">Blog</p>
+      <img src="/assets/images/drone-logo.png" alt="" />
+      <p class="sub-title mb-0">Return & Warranty</p>
+      <img src="/assets/images/drone-logo.png" alt="" />
+      <p class="sub-title mb-0">Contact</p>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+    <script src="/jaavasc.js"></script>
+  </body>
+</html>
